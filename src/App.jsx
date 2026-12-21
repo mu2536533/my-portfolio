@@ -144,7 +144,7 @@ function App() {
   >
     GitHub ↗
   </a>
-      <a href="www.linkedin.com/in/
+      <a href="https://www.linkedin.com/in/
         mohamed-usman-umer-757aa3457"
        target="_blank"
        rel="noopener noreferrer"
