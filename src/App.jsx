@@ -144,6 +144,11 @@ function App() {
   >
     GitHub ↗
   </a>
+      <a href="www.linkedin.com/in/
+        mohamed-usman-umer-757aa3457"
+       target="_blank"
+       rel="noopener noreferrer"
+       className="px-6 py-3 rounded-full border border-purple-500 text-white">Linkedin</a>
      <a
         href="mailto:mohamedusmanumer4@gmail.com"
         className="border border-purple-500 px-5 py-3 rounded-full hover:bg-purple-600 transition"
