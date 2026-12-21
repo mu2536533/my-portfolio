@@ -341,10 +341,12 @@ function App() {
     </p>
 
     <form
-      action="https://formsubmit.co/fcfa05ab7aa538198d07009e33de9f17"
+      action="https://api.web3forms.com/submit"
       method="POST"
       className="space-y-6"
     >
+      <input type="hidden" name="access_key" value="9ef28656-3f3c-4a0d-9e9f-f4b0ca8f73e9" />
+       
       <input
         type="text"
         name="name"
