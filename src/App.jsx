@@ -341,11 +341,10 @@ function App() {
     </p>
 
     <form
-      action="https://formsubmit.co/mohamedusmanumer4@gmail.com"
+      action="https://formsubmit.co/fcfa05ab7aa538198d07009e33de9f17"
       method="POST"
       className="space-y-6"
     >
-
       <input
         type="text"
         name="name"
