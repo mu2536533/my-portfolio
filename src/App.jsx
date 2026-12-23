@@ -35,7 +35,7 @@ function App() {
     },
      {number: "04",
        title: "social media App",
-       description: "A social media platform where users can sign up ,post and interact.",
+       description: " just I have done for learning purpose only, I have done authentication, tables of DB such as users, comments, likes etc. ",
        tech: "next.Appwrite" }
   ];
 
@@ -114,7 +114,7 @@ function App() {
           </h2>
 
           <p className="text-gray-400 text-lg leading-8 mt-6 max-w-xl">
-            I'm a passionate web developer who loves
+            I'm 3rd year computer science students and web developer who loves
             building modern, creative and user-friendly
             websites. I enjoy learning new technologies
             and creating digital solutions.
@@ -144,11 +144,6 @@ function App() {
   >
     GitHub ↗
   </a>
-      <a href="https://www.linkedin.com/in/
-        mohamed-usman-umer-757aa3457"
-       target="_blank"
-       rel="noopener noreferrer"
-       className="px-6 py-3 rounded-full border border-purple-500 text-white">Linkedin</a>
      <a
         href="mailto:mohamedusmanumer4@gmail.com"
         className="border border-purple-500 px-5 py-3 rounded-full hover:bg-purple-600 transition"
