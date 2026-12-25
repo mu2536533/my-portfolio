@@ -34,7 +34,7 @@ function App() {
       tech: "HTML • CSS • JavaScript"
     },
      {number: "04",
-       title: "social media App",
+       title: "social media App or Hawaasummaa",
        description: " just I have done for learning purpose only, I have done authentication, tables of DB such as users, comments, likes etc. ",
        tech: "next.Appwrite" }
   ];
